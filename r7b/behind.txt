@@ -1,0 +1,1 @@
+R7b behind: arquivo sintético para o PR de teste de poly-e6-a
