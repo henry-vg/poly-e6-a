@@ -6,4 +6,4 @@ def round_cents(value):
 
 
 def discounted(price, pct):
-    return round_cents(price * pct / 100)
+    return round_cents(price * (100 - pct) / 100)
